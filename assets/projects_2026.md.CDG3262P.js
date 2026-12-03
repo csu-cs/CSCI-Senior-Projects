@@ -1,0 +1,1 @@
+import{V as e,et as t,mt as n}from"./chunks/framework.DXYAzton.js";var r=JSON.parse(`{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"projects/2026.md","filePath":"projects/2026.md","lastUpdated":1796318081000}`),i={name:`projects/2026.md`};function a(e,r,i,a,o,s){return n(),t(`div`)}var o=e(i,[[`render`,a]]);export{r as __pageData,o as default};
