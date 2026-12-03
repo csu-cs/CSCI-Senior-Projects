@@ -90,6 +90,7 @@ function sidebarNotes() {
 			text: 'Browse Projects',
 			collapsed: true,
 			items: [
+				{ text: '2026 – 2027', link: '/projects/2026' },
 				{ text: '2025 – 2026', link: '/projects/2025' },
 				{ text: '2024 – 2025', link: '/projects/2024' },
 				{ text: '2023 – 2024', link: '/projects/2023' },
